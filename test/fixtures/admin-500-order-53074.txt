@@ -1,0 +1,9 @@
+Render error in pos-delivery: /home/nodeuser/deploy/ADMIN-als-flowers-2021/views/pos-delivery.ejs:28
+    26|     font-size: 25px;
+    27|     line-height: 31px;">
+ >> 28|         <div>To: <%= order.shipping_address.first_name %> <%= order.shipping_address.last_name %></div>
+    29|         <div>****  Delivery  ****</div>
+    30|         <div><%= order.shipping_address.address1 %>, <%= order.shipping_address.address2 %></div>
+    31|         <div><%= order.shipping_address.city %>, <%= order.shipping_address.state %> <%= order.shipping_address.zip %></div>
+
+Cannot read property 'first_name' of null
